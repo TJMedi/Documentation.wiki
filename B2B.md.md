@@ -7,5 +7,5 @@ Net Premium Revenue B2B 	40 778 843	41 137 260
 Written Premium GHI	        9 595 188	9 551 723
 
 ```
-- [ ] HomeLocation po nowemu od listopada  -- jednak ta kostka po prostu nie ma HomeLocation , więc super
+- [ ] HomeLocation po nowemu od listopada  -- jednak ta kostka po prostu nie ma HomeLocation , więc nie trzeba zmieniać algorytmu na zgodny z FINDWDB
 - [ ] Po nowemu PeriodCorrection i Terminacja itd.
